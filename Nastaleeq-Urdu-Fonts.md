@@ -55,5 +55,3 @@ Use The Jameel Noori Nastaliq module, enjoy the beauty and convenience of Urdu o
 
 ### Credit
 Me (Hassan Karim)
-
-Welcome to the Nastaliq-Urdu_font wiki!
